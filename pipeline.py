@@ -7,6 +7,7 @@ import threading
 import shutil
 import gc
 import hashlib
+import math
 from pathlib import Path
 from collections import defaultdict, Counter
 from itertools import chain
@@ -18,7 +19,7 @@ CODE_FILES = (
     "src/inference/__init__.py",
     "src/validation/__init__.py",
 )
-CANDIDATE_MODELS = ("B4", "personal_multi", "strict_fill")
+CANDIDATE_MODELS = ("B4", "personal_multi", "strict_fill", "strict_fill_m4")
 
 cfg = json.loads(Path(os.environ.get("AVITO_CONFIG", "configs/run.json")).read_text())
 for var in (
@@ -266,6 +267,20 @@ def segment(
                 "personal_multi": blend([(ms, 1.4)]),
                 "strict_fill": list(dict.fromkeys(chain(top, fill_pool)))[:500],
             }
+            if state["choice"] == "strict_fill_m4" or valid:
+                fill_sc = defaultdict(float)
+                for src, w in ((ms, 1.4), (co, 0.8), (nearby, 0.65), (trend, 0.45)):
+                    for j, it in enumerate(src):
+                        fill_sc[it] += w / (10 + j)
+                comp = dict(fill_sc)
+                for xi in history:
+                    it = xi["i"]
+                    p_sc = intent(xi, t)
+                    if xi["favs"] > 0 or xi["views"] >= 2 or (t - xi["t"]) <= 21600:
+                        comp[it] = 100.0 + p_sc
+                    else:
+                        comp[it] = fill_sc.get(it, 0.0) + 1.8 * math.log1p(p_sc * 4.0)
+                models["strict_fill_m4"] = sorted(comp, key=lambda it: (-comp[it], it))[:500]
             if not valid:
                 items = models[state["choice"]][:10]
             else:
