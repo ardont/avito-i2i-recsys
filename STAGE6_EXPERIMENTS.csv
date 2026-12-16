@@ -1,0 +1,2 @@
+stage,experiment_id,model,fold,scope,requests,pos,ndcg10,oracle10,hr10,recall10,recall100,recall200,delta_vs_v2,peak_mb,seconds,notes
+baseline,v2_frozen,strict_fill_v2,-3d,sub4,25979,1213,0.16323,0.56891,0.39159,0.24434,0.52259,0.57268,0.00000,,,Frozen Stage 4 baseline (Stepik 0.15187)

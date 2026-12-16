@@ -1,0 +1,21 @@
+{
+  "stage": "stage6-contact-prediction",
+  "branch": "stage6-contact-prediction",
+  "base_commit": "d8f2a1227b91faf2c9dc601d51b951c039da73e0",
+  "baseline_model": "strict_fill_v2 (Stepik 0.15187, attempt 03)",
+  "server_192_168_16_16": "blocked (note17-2 no OpenVPN route, debian SSH timeout/denied, RDP-only without credentials)",
+  "compute_host": "note17-2 (100.91.228.124, deferred until Stage 5 PID 10388 finishes)",
+  "done": [
+    "worktree_setup",
+    "server_check",
+    "stage6_docs_scaffold"
+  ],
+  "running": [],
+  "next": [
+    "temporal_contact_graph_module",
+    "temporal_isolation_tests",
+    "stage6a_sub4_prototype_after_stage5_pid10388"
+  ],
+  "blind_lockbox_stage5": "-7d (reserved for Stage 5)",
+  "blind_lockbox_stage6_candidate": "-8d (unopened historical cutoff, train cutoffs C <= -9d)"
+}
