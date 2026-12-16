@@ -1,0 +1,21 @@
+{
+  "files": {
+    "answer_extra.csv": {
+      "rows": 539098,
+      "short": 13,
+      "bytes": 72135587
+    },
+    "answer.csv": {
+      "rows": 31038,
+      "short": 1,
+      "bytes": 4153579
+    }
+  },
+  "resources": {
+    "seconds": 1128.3129999997327,
+    "train": 147.55199999950128,
+    "infer": 953.7560000004596,
+    "peak_mb": 1815
+  },
+  "model": "strict_fill"
+}

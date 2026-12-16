@@ -1,0 +1,17 @@
+{
+  "all": {
+    "queries": 950244,
+    "users": 199323,
+    "anchors": 573388,
+    "mean_time_s": -10483.738150411895,
+    "segments": 2238
+  },
+  "sample": {
+    "queries": 121843,
+    "users": 24961,
+    "anchors": 102695,
+    "mean_time_s": -10385.453280040709,
+    "segments": 2081
+  },
+  "segment_tv": 0.0717906838617629
+}

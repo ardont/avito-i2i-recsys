@@ -1,0 +1,12 @@
+bootcamp_w1_2027/
+*.parquet
+*.zip
+*.ovpn
+*.rdp
+__pycache__/
+graphify-out/
+.venv/
+artifacts/
+*.log
+*.pyz
+deps.ok

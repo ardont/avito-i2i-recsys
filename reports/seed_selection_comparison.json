@@ -1,0 +1,204 @@
+{
+  "dev3": {
+    "seconds": 89.3,
+    "infer_raw5": {
+      "requests": 25979,
+      "pos": 1213,
+      "users_pos": 216,
+      "strict_fill": {
+        "ndcg10": 0.16323,
+        "hr10": 0.39159,
+        "r10": 0.24434,
+        "r100": 0.52088
+      },
+      "B4": {
+        "ndcg10": 0.1585,
+        "hr10": 0.38087,
+        "r10": 0.235,
+        "r100": 0.46971
+      },
+      "personal_multi": {
+        "ndcg10": 0.15625,
+        "hr10": 0.385,
+        "r10": 0.23747,
+        "r100": 0.51843
+      }
+    },
+    "unified_f4": {
+      "requests": 25979,
+      "pos": 1213,
+      "users_pos": 216,
+      "strict_fill": {
+        "ndcg10": 0.16323,
+        "hr10": 0.39159,
+        "r10": 0.24434,
+        "r100": 0.52259
+      },
+      "B4": {
+        "ndcg10": 0.1585,
+        "hr10": 0.38087,
+        "r10": 0.235,
+        "r100": 0.46971
+      },
+      "personal_multi": {
+        "ndcg10": 0.15626,
+        "hr10": 0.385,
+        "r10": 0.23747,
+        "r100": 0.51931
+      }
+    },
+    "pred_diff_infer_raw5_vs_f4": 101,
+    "top1_diff_infer_raw5_vs_f4": 0,
+    "full_truth_bootstrap_vs_B4": {
+      "delta_point": 0.00473,
+      "ci95": [
+        0.00158,
+        0.00944
+      ],
+      "share_gt_0": 0.9995
+    },
+    "full_truth_bootstrap_vs_PM": {
+      "delta_point": 0.00697,
+      "ci95": [
+        -0.00642,
+        0.0221
+      ],
+      "share_gt_0": 0.8545
+    }
+  },
+  "val2": {
+    "seconds": 159.3,
+    "infer_raw5": {
+      "requests": 26939,
+      "pos": 854,
+      "users_pos": 180,
+      "strict_fill": {
+        "ndcg10": 0.25074,
+        "hr10": 0.3466,
+        "r10": 0.30452,
+        "r100": 0.47875
+      },
+      "B4": {
+        "ndcg10": 0.25034,
+        "hr10": 0.33958,
+        "r10": 0.30101,
+        "r100": 0.43667
+      },
+      "personal_multi": {
+        "ndcg10": 0.24139,
+        "hr10": 0.34543,
+        "r10": 0.30184,
+        "r100": 0.46675
+      }
+    },
+    "unified_f4": {
+      "requests": 26939,
+      "pos": 854,
+      "users_pos": 180,
+      "strict_fill": {
+        "ndcg10": 0.25074,
+        "hr10": 0.3466,
+        "r10": 0.30452,
+        "r100": 0.47992
+      },
+      "B4": {
+        "ndcg10": 0.25034,
+        "hr10": 0.33958,
+        "r10": 0.30101,
+        "r100": 0.43667
+      },
+      "personal_multi": {
+        "ndcg10": 0.24133,
+        "hr10": 0.34543,
+        "r10": 0.30184,
+        "r100": 0.47026
+      }
+    },
+    "pred_diff_infer_raw5_vs_f4": 112,
+    "top1_diff_infer_raw5_vs_f4": 0,
+    "full_truth_bootstrap_vs_B4": {
+      "delta_point": 0.00039,
+      "ci95": [
+        -0.0039,
+        0.0047
+      ],
+      "share_gt_0": 0.5895
+    },
+    "full_truth_bootstrap_vs_PM": {
+      "delta_point": 0.00941,
+      "ci95": [
+        -0.00391,
+        0.02429
+      ],
+      "share_gt_0": 0.924
+    },
+    "pred_diff_valid_raw20_vs_f4": 0
+  },
+  "hold1": {
+    "seconds": 92.8,
+    "infer_raw5": {
+      "requests": 24522,
+      "pos": 1109,
+      "users_pos": 184,
+      "strict_fill": {
+        "ndcg10": 0.32069,
+        "hr10": 0.41208,
+        "r10": 0.37589,
+        "r100": 0.51521
+      },
+      "B4": {
+        "ndcg10": 0.32078,
+        "hr10": 0.41298,
+        "r10": 0.37725,
+        "r100": 0.48335
+      },
+      "personal_multi": {
+        "ndcg10": 0.28721,
+        "hr10": 0.42651,
+        "r10": 0.38048,
+        "r100": 0.51981
+      }
+    },
+    "unified_f4": {
+      "requests": 24522,
+      "pos": 1109,
+      "users_pos": 184,
+      "strict_fill": {
+        "ndcg10": 0.32069,
+        "hr10": 0.41208,
+        "r10": 0.37589,
+        "r100": 0.51679
+      },
+      "B4": {
+        "ndcg10": 0.32078,
+        "hr10": 0.41298,
+        "r10": 0.37725,
+        "r100": 0.48335
+      },
+      "personal_multi": {
+        "ndcg10": 0.28727,
+        "hr10": 0.42651,
+        "r10": 0.38048,
+        "r100": 0.52093
+      }
+    },
+    "pred_diff_infer_raw5_vs_f4": 105,
+    "top1_diff_infer_raw5_vs_f4": 0,
+    "full_truth_bootstrap_vs_B4": {
+      "delta_point": -8e-05,
+      "ci95": [
+        -0.00309,
+        0.00285
+      ],
+      "share_gt_0": 0.494
+    },
+    "full_truth_bootstrap_vs_PM": {
+      "delta_point": 0.03343,
+      "ci95": [
+        -0.00151,
+        0.0844
+      ],
+      "share_gt_0": 0.966
+    }
+  }
+}

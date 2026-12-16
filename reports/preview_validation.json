@@ -1,0 +1,16 @@
+{
+  "files": {
+    "answer.csv": {
+      "rows": 31038,
+      "short": 1,
+      "bytes": 4153579
+    }
+  },
+  "resources": {
+    "seconds": 190.8629999998957,
+    "train": 97.72099999926286,
+    "infer": 68.81000000104541,
+    "peak_mb": 1111
+  },
+  "model": "strict_fill"
+}

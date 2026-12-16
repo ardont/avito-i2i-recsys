@@ -1,0 +1,38 @@
+{
+  "done": [
+    "EDA",
+    "baseline",
+    "baseline_check",
+    "dev3",
+    "train5_features",
+    "catboost",
+    "holdout",
+    "cli_smoke",
+    "final_prediction",
+    "transfer",
+    "check_extra",
+    "attempt_01",
+    "stage3_diagnostics",
+    "stage3_experiments_abcde",
+    "stage3_val2_independent",
+    "strict_fill_integration",
+    "attempt_02",
+    "stage4_audit_p1_p6",
+    "attempt_03_strict_fill_v2",
+    "clean_clone_reproducibility",
+    "graphify_update",
+    "avito_final_and_review_v2"
+  ],
+  "running": [],
+  "next": [
+    "optional_multi_fold_yetirank_tail"
+  ],
+  "baseline": "submission/baseline.csv",
+  "chosen": "strict_fill",
+  "algo_version": "strict_fill_v2",
+  "previous_chosen": "personal_multi",
+  "submission": "submission/answer.csv",
+  "submission_extra": "submission/answer_extra.csv",
+  "validation": "reports/submission_validation.json",
+  "metrics": "reports/experiments.csv"
+}

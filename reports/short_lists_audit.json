@@ -1,0 +1,119 @@
+[
+  {
+    "request_id": "r_274067930_-147377200",
+    "user_id": 274067930,
+    "anchor_item_id": -147377200,
+    "microcat_id": -289134221,
+    "region_id": 753742451,
+    "rec_len": 0,
+    "admissible_pool": 0
+  },
+  {
+    "request_id": "r_-130041297_484156558",
+    "user_id": -130041297,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_-1592929298_484156558",
+    "user_id": -1592929298,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_-1980410388_484156558",
+    "user_id": -1980410388,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_-246737720_484156558",
+    "user_id": -246737720,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_-545706423_484156558",
+    "user_id": -545706423,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_-822659102_484156558",
+    "user_id": -822659102,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_1171266264_484156558",
+    "user_id": 1171266264,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_1423901397_484156558",
+    "user_id": 1423901397,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_380545541_484156558",
+    "user_id": 380545541,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_638580714_484156558",
+    "user_id": 638580714,
+    "anchor_item_id": 484156558,
+    "microcat_id": -587741174,
+    "region_id": 753742451,
+    "rec_len": 3,
+    "admissible_pool": 3
+  },
+  {
+    "request_id": "r_-147950119_1956390277",
+    "user_id": -147950119,
+    "anchor_item_id": 1956390277,
+    "microcat_id": -921279282,
+    "region_id": 813429621,
+    "rec_len": 7,
+    "admissible_pool": 7
+  },
+  {
+    "request_id": "r_269118388_-74214372",
+    "user_id": 269118388,
+    "anchor_item_id": -74214372,
+    "microcat_id": -921279282,
+    "region_id": 813429621,
+    "rec_len": 7,
+    "admissible_pool": 7
+  }
+]

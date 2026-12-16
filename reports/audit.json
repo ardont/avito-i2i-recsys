@@ -1,0 +1,102 @@
+{
+  "requests": {
+    "rows": 31038,
+    "unique": 31038,
+    "users": 11397,
+    "anchors": 28661,
+    "nulls": 0,
+    "time": [
+      -21600000000,
+      -9694000000.0,
+      -1000000
+    ]
+  },
+  "extra": {
+    "rows": 539098,
+    "unique": 539098,
+    "users": 198659,
+    "anchors": 350574,
+    "nulls": 0,
+    "time": [
+      -21600000000,
+      -9706000000.0,
+      -1000000
+    ]
+  },
+  "missing_extra": 0,
+  "history_nulls": 698955,
+  "events": [
+    {
+      "event_type": "favorite",
+      "len": 7309630,
+      "last_day": 270533,
+      "start": -2419200000000,
+      "end": -1000000
+    },
+    {
+      "event_type": "first_text_message",
+      "len": 1787777,
+      "last_day": 67990,
+      "start": -2419199000000,
+      "end": -2000000
+    },
+    {
+      "event_type": "view",
+      "len": 94147047,
+      "last_day": 3564059,
+      "start": -2419200000000,
+      "end": -1000000
+    }
+  ],
+  "user_events": 2136464,
+  "unmatched_views": 0,
+  "missing_catalog": 0,
+  "catalog_nulls": 159493,
+  "groups": 1976,
+  "catalog_in_groups": 18381591,
+  "duplicate_ids_in_groups": 0,
+  "available": {
+    "positive": 31038,
+    "below10": 1,
+    "quantiles": [
+      3.0,
+      1818.0,
+      15661.0,
+      134767.0,
+      686970.0
+    ]
+  },
+  "view": {
+    "positive": 20030,
+    "below10": 24586,
+    "quantiles": [
+      0.0,
+      0.0,
+      2.0,
+      22.0,
+      1606.0
+    ]
+  },
+  "favorite": {
+    "positive": 7425,
+    "below10": 30455,
+    "quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      109.0
+    ]
+  },
+  "first_text_message": {
+    "positive": 2949,
+    "below10": 30917,
+    "quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      163.0
+    ]
+  }
+}

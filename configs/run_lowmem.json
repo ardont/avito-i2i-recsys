@@ -1,0 +1,14 @@
+{
+  "threads": 2,
+  "memory_limit": "500MB",
+  "batch_size": 2048,
+  "temp": "artifacts/spill",
+  "buckets": 48,
+  "dev_mod": 8,
+  "seed": 42,
+  "data": "bootcamp_w1_2027/data",
+  "cache": "artifacts",
+  "rss_limit_mb": 2800,
+  "default_choice": "strict_fill",
+  "algo_version": "strict_fill_v2"
+}
